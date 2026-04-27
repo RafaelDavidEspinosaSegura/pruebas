@@ -1,0 +1,11 @@
+C:\Users\Usuario\Documents\API's\VideoGamesApi\VideoGamesApi.Application\bin\Debug\net10.0\VideoGamesApi.Application.deps.json
+C:\Users\Usuario\Documents\API's\VideoGamesApi\VideoGamesApi.Application\bin\Debug\net10.0\VideoGamesApi.Application.dll
+C:\Users\Usuario\Documents\API's\VideoGamesApi\VideoGamesApi.Application\bin\Debug\net10.0\VideoGamesApi.Application.pdb
+C:\Users\Usuario\Documents\API's\VideoGamesApi\VideoGamesApi.Application\obj\Debug\net10.0\VideoGamesApi.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Usuario\Documents\API's\VideoGamesApi\VideoGamesApi.Application\obj\Debug\net10.0\VideoGamesApi.Application.AssemblyInfoInputs.cache
+C:\Users\Usuario\Documents\API's\VideoGamesApi\VideoGamesApi.Application\obj\Debug\net10.0\VideoGamesApi.Application.AssemblyInfo.cs
+C:\Users\Usuario\Documents\API's\VideoGamesApi\VideoGamesApi.Application\obj\Debug\net10.0\VideoGamesApi.Application.csproj.CoreCompileInputs.cache
+C:\Users\Usuario\Documents\API's\VideoGamesApi\VideoGamesApi.Application\obj\Debug\net10.0\VideoGamesApi.Application.dll
+C:\Users\Usuario\Documents\API's\VideoGamesApi\VideoGamesApi.Application\obj\Debug\net10.0\refint\VideoGamesApi.Application.dll
+C:\Users\Usuario\Documents\API's\VideoGamesApi\VideoGamesApi.Application\obj\Debug\net10.0\VideoGamesApi.Application.pdb
+C:\Users\Usuario\Documents\API's\VideoGamesApi\VideoGamesApi.Application\obj\Debug\net10.0\ref\VideoGamesApi.Application.dll

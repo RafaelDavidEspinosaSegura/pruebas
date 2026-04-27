@@ -1,0 +1,15 @@
+C:\Users\Usuario\Documents\API's\VideoGamesApi\VideoGamesApi.Infrastructure\bin\Debug\net10.0\VideoGamesApi.Infrastructure.deps.json
+C:\Users\Usuario\Documents\API's\VideoGamesApi\VideoGamesApi.Infrastructure\bin\Debug\net10.0\VideoGamesApi.Infrastructure.dll
+C:\Users\Usuario\Documents\API's\VideoGamesApi\VideoGamesApi.Infrastructure\bin\Debug\net10.0\VideoGamesApi.Infrastructure.pdb
+C:\Users\Usuario\Documents\API's\VideoGamesApi\VideoGamesApi.Infrastructure\bin\Debug\net10.0\VideoGamesApi.Domain.dll
+C:\Users\Usuario\Documents\API's\VideoGamesApi\VideoGamesApi.Infrastructure\bin\Debug\net10.0\VideoGamesApi.Domain.pdb
+C:\Users\Usuario\Documents\API's\VideoGamesApi\VideoGamesApi.Infrastructure\obj\Debug\net10.0\VideoGamesApi.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\Usuario\Documents\API's\VideoGamesApi\VideoGamesApi.Infrastructure\obj\Debug\net10.0\VideoGamesApi.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Usuario\Documents\API's\VideoGamesApi\VideoGamesApi.Infrastructure\obj\Debug\net10.0\VideoGamesApi.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\Usuario\Documents\API's\VideoGamesApi\VideoGamesApi.Infrastructure\obj\Debug\net10.0\VideoGamesApi.Infrastructure.AssemblyInfo.cs
+C:\Users\Usuario\Documents\API's\VideoGamesApi\VideoGamesApi.Infrastructure\obj\Debug\net10.0\VideoGamesApi.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\Usuario\Documents\API's\VideoGamesApi\VideoGamesApi.Infrastructure\obj\Debug\net10.0\VideoGam.4685D06B.Up2Date
+C:\Users\Usuario\Documents\API's\VideoGamesApi\VideoGamesApi.Infrastructure\obj\Debug\net10.0\VideoGamesApi.Infrastructure.dll
+C:\Users\Usuario\Documents\API's\VideoGamesApi\VideoGamesApi.Infrastructure\obj\Debug\net10.0\refint\VideoGamesApi.Infrastructure.dll
+C:\Users\Usuario\Documents\API's\VideoGamesApi\VideoGamesApi.Infrastructure\obj\Debug\net10.0\VideoGamesApi.Infrastructure.pdb
+C:\Users\Usuario\Documents\API's\VideoGamesApi\VideoGamesApi.Infrastructure\obj\Debug\net10.0\ref\VideoGamesApi.Infrastructure.dll

@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="VideoGamesApi.Application/VideoGamesApi.Application.csproj" />
+  <Project Path="VideoGamesApi.Domain/VideoGamesApi.Domain.csproj" />
+  <Project Path="VideoGamesApi.Infrastructure/VideoGamesApi.Infrastructure.csproj" />
+  <Project Path="VideoGamesApi/VideoGamesApi.csproj" />
+</Solution>
